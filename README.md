@@ -1,6 +1,7 @@
 # Network Performance ETL Pipeline
 
 Loads Ookla open mobile performance tiles for four Indian city areas into PostgreSQL.
+This is a segment of ETL pipeline I made for the networking analysis for my UMC hackathon project
 
 ```mermaid
 erDiagram
